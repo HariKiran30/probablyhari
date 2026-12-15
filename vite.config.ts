@@ -11,7 +11,8 @@ export default defineConfig({
     tailwindcss(),
     // src/server.ts wraps the SSR handler so server errors keep their stack.
     tanstackStart({ server: { entry: "server" } }),
-    nitro(),
+    // Build for Cloudflare Pages: output goes to dist/ (static files plus _worker.js).
+    nitro({ preset: "cloudflare_pages" }),
     viteReact(),
   ],
   resolve: { dedupe: ["react", "react-dom", "@tanstack/react-router", "@tanstack/react-start"] },
