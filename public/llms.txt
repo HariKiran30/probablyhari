@@ -1,0 +1,18 @@
+# Hari Kiran
+
+
+Email: harikirantiriveedi30@gmail.com
+LinkedIn: https://www.linkedin.com/in/hari-kiran-tiriveedi/
+GitHub: https://github.com/HariKiran30/
+
+## Selected projects
+
+- Aria: an AI voice receptionist that answers customer calls and queries by voice.
+- [HelmetSpot](https://github.com/HariKiran30/VehicleNumPlateDetection-and-Text-Extraction): a vision model that spots riders without helmets, then finds, photographs and crops their number plate for text extraction.
+- [Urban Area Analysis](https://github.com/HariKiran30/Urban-Area-Analysis-using-Python-and-GIS): Python and GIS analysis of patterns in urban life.
+
+More projects: https://github.com/HariKiran30/
+
+## Contact
+
+Email harikirantiriveedi30@gmail.com, or see https://github.com/HariKiran30/
